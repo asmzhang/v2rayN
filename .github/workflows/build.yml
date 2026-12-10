@@ -1,6 +1,7 @@
 name: build
 
 on:
+  workflow_dispatch:
   workflow_call:
     inputs:
       target: # windows linux macos

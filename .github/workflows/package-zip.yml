@@ -1,6 +1,7 @@
 name: package and release Zip
 
 on:
+  workflow_dispatch:
   workflow_call:
     inputs:
       release_tag:

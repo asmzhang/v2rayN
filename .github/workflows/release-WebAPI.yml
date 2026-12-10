@@ -1,6 +1,12 @@
 name: release v2rayN.WebAPI
 
 on:
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Release tag (for example 7.x.y).'
+        required: true
+        type: string
   workflow_call:
     inputs:
       release_tag:
@@ -9,12 +15,6 @@ on:
     secrets:
       GPG_PRIVATE_KEY:
         required: false
-  workflow_dispatch:
-    inputs:
-      release_tag:
-        description: 'Release tag (for example 7.x.y).'
-        required: true
-        type: string
 
 permissions:
   contents: write
